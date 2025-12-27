@@ -63,7 +63,7 @@ Access to the platform is restricted to authenticated college students using the
 
 ### 1️. Clone the Repository
 ```bash
-git clone https://github.com/bhartidhotre/CampusMart.git
+git clone https://github.com/bhartidhotre/Campusmart-Web-App.git
 ```
 ### 2. Navigate to Project Folder
 ```bash
